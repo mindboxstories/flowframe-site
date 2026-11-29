@@ -1,0 +1,66 @@
+{
+  "slug": "deals-2026-11-29",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/black-friday-2026",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily deal Short 29 Nov 2026 (Cyber Monday weekend), format v3 single (one pick, problem-first hook).",
+  "segments": [
+    {
+      "id": "ninjablast",
+      "kind": "item",
+      "n": 1,
+      "name": "Ninja Blast Max blender",
+      "price": "$58.99",
+      "img": "https://images.unsplash.com/photo-1573613441974-e89ab51c7bd7",
+      "asin": "B0GX2854FQ",
+      "was": "$99.99",
+      "sources": [
+        "Amazon listing 29 Nov",
+        "USA Today Amazon Lightning Deals 29 Nov"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal · checked today",
+      "title": {
+        "pre": "Blender too bulky?",
+        "accent": "$58.99 fixes it"
+      },
+      "hook": "Blender too bulky to take anywhere? Fifty-eight ninety-nine fixes it.",
+      "picks": [
+        {
+          "id": "ninjablast",
+          "text": "The Ninja Blast Max, fifty-eight dollars and ninety-nine cents. The catch? It blends one twenty-two ounce cup at a time.",
+          "feel": "Blend it anywhere",
+          "catch": "One 22 oz cup at a time."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a smoothie fan"
+    }
+  ],
+  "youtube": {
+    "title": "Blender too bulky? Ninja Blast Max is $58.99 today #shorts",
+    "tags": [
+      "ninja blast max",
+      "portable blender",
+      "ninja blender deal",
+      "cyber monday deals 2026",
+      "amazon deals",
+      "kitchen gadgets",
+      "gift ideas under 100",
+      "deals today"
+    ],
+    "description": "Ninja Blast Max Portable Blender (22 oz, cordless): $58.99 (list $99.99), checked Nov 29, 2026. Sources: Amazon listing (29 Nov, Cyber Monday Deal, sold by Amazon) and USA Today Amazon Cyber Monday Lightning Deals (29 Nov, 41% off, $58.99).\n\nUS: https://www.amazon.com/dp/B0GX2854FQ?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Ninja+Blast+Max+portable+blender&tag=digittouch-21\n(Links in Shorts aren't clickable: use the link on our channel page.)\n\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
