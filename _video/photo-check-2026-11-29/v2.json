@@ -1,0 +1,186 @@
+{
+  "slug": "photo-check-2026-11-29",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/black-friday-2026",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Throwaway photo check, delete after.",
+  "segments": [
+    {
+      "id": "p1",
+      "kind": "item",
+      "n": 1,
+      "name": "Photo 1",
+      "price": "$58.99",
+      "img": "https://images.unsplash.com/photo-1781693654945-aa60c1fea32d",
+      "asin": "B0GX2854FQ",
+      "was": "$99.99",
+      "sources": [
+        "Amazon listing 29 Nov",
+        "USA Today Amazon Lightning Deals 29 Nov"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p2",
+      "kind": "item",
+      "n": 2,
+      "name": "Photo 2",
+      "price": "$58.99",
+      "img": "https://images.unsplash.com/photo-1780511879742-a77cb3b23c20",
+      "asin": "B0GX2854FQ",
+      "was": "$99.99",
+      "sources": [
+        "Amazon listing 29 Nov",
+        "USA Today Amazon Lightning Deals 29 Nov"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p3",
+      "kind": "item",
+      "n": 3,
+      "name": "Photo 3",
+      "price": "$58.99",
+      "img": "https://images.unsplash.com/photo-1622818426197-d54f85b88690",
+      "asin": "B0GX2854FQ",
+      "was": "$99.99",
+      "sources": [
+        "Amazon listing 29 Nov",
+        "USA Today Amazon Lightning Deals 29 Nov"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p4",
+      "kind": "item",
+      "n": 4,
+      "name": "Photo 4",
+      "price": "$58.99",
+      "img": "https://images.unsplash.com/photo-1566304088305-44f227da240e",
+      "asin": "B0GX2854FQ",
+      "was": "$99.99",
+      "sources": [
+        "Amazon listing 29 Nov",
+        "USA Today Amazon Lightning Deals 29 Nov"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p5",
+      "kind": "item",
+      "n": 5,
+      "name": "Photo 5",
+      "price": "$58.99",
+      "img": "https://images.unsplash.com/photo-1573613442206-fbbc2a5c487f",
+      "asin": "B0GX2854FQ",
+      "was": "$99.99",
+      "sources": [
+        "Amazon listing 29 Nov",
+        "USA Today Amazon Lightning Deals 29 Nov"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p6",
+      "kind": "item",
+      "n": 6,
+      "name": "Photo 6",
+      "price": "$58.99",
+      "img": "https://images.unsplash.com/photo-1585781831566-836ad33952b9",
+      "asin": "B0GX2854FQ",
+      "was": "$99.99",
+      "sources": [
+        "Amazon listing 29 Nov",
+        "USA Today Amazon Lightning Deals 29 Nov"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal \u00b7 checked today",
+      "title": {
+        "pre": "Blender too bulky?",
+        "accent": "$58.99 fixes it"
+      },
+      "hook": "Photo check.",
+      "picks": [
+        {
+          "id": "p1",
+          "text": "Photo 1. The catch? Test.",
+          "feel": "check",
+          "catch": "test"
+        },
+        {
+          "id": "p2",
+          "text": "Photo 2. The catch? Test.",
+          "feel": "check",
+          "catch": "test"
+        },
+        {
+          "id": "p3",
+          "text": "Photo 3. The catch? Test.",
+          "feel": "check",
+          "catch": "test"
+        },
+        {
+          "id": "p4",
+          "text": "Photo 4. The catch? Test.",
+          "feel": "check",
+          "catch": "test"
+        },
+        {
+          "id": "p5",
+          "text": "Photo 5. The catch? Test.",
+          "feel": "check",
+          "catch": "test"
+        },
+        {
+          "id": "p6",
+          "text": "Photo 6. The catch? Test.",
+          "feel": "check",
+          "catch": "test"
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a smoothie fan"
+    }
+  ],
+  "youtube": {
+    "title": "Blender too bulky? Ninja Blast Max is $58.99 today #shorts",
+    "tags": [
+      "ninja blast max",
+      "portable blender",
+      "ninja blender deal",
+      "cyber monday deals 2026",
+      "amazon deals",
+      "kitchen gadgets",
+      "gift ideas under 100",
+      "deals today"
+    ],
+    "description": "Ninja Blast Max Portable Blender (22 oz, cordless): $58.99 (list $99.99), checked Nov 29, 2026. Sources: Amazon listing (29 Nov, Cyber Monday Deal, sold by Amazon) and USA Today Amazon Cyber Monday Lightning Deals (29 Nov, 41% off, $58.99).\n\nUS: https://www.amazon.com/dp/B0GX2854FQ?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Ninja+Blast+Max+portable+blender&tag=digittouch-21\n(Links in Shorts aren't clickable: use the link on our channel page.)\n\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
