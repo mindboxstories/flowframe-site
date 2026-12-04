@@ -1,0 +1,66 @@
+{
+  "slug": "deals-2026-12-04",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily deal Short 4 Dec 2026, format v3 single (one pick, problem-first hook).",
+  "segments": [
+    {
+      "id": "ninjaaf141",
+      "kind": "item",
+      "n": 1,
+      "name": "Ninja Air Fryer Pro",
+      "price": "$78.99",
+      "img": "https://images.unsplash.com/photo-1781737857663-f1f14a60ba46",
+      "asin": "B0CSZ7WBYW",
+      "was": "$129.99",
+      "sources": [
+        "Amazon listing 4 Dec",
+        "Gizmodo 2 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal · checked today",
+      "title": {
+        "pre": "Soggy leftovers?",
+        "accent": "$78.99 fixes it"
+      },
+      "hook": "Leftover pizza always comes out soggy? Seventy-eight ninety-nine fixes it.",
+      "picks": [
+        {
+          "id": "ninjaaf141",
+          "text": "The Ninja Air Fryer Pro, seventy-eight dollars and ninety-nine cents. The catch? The basket is nonstick, so skip the metal tongs.",
+          "feel": "Crispy again in minutes",
+          "catch": "Nonstick basket: skip metal tongs."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a pizza lover"
+    }
+  ],
+  "youtube": {
+    "title": "Soggy leftovers? Ninja Air Fryer Pro is $78.99 today #shorts",
+    "tags": [
+      "ninja air fryer pro",
+      "ninja af141",
+      "air fryer deal",
+      "amazon deals",
+      "kitchen gadgets",
+      "gift ideas under 100",
+      "christmas gift ideas 2026",
+      "deals today"
+    ],
+    "description": "Ninja Air Fryer Pro 5 Qt, 4-in-1 (AF141): $78.99 (list $129.99), checked Dec 4, 2026. Sources: Amazon listing (4 Dec, Limited time deal, sold by Amazon) and Gizmodo (2 Dec, 39% off, $79).\n\nUS: https://www.amazon.com/dp/B0CSZ7WBYW?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Ninja+Air+Fryer+Pro+AF141&tag=digittouch-21\n(Links in Shorts aren't clickable: use the link on our channel page.)\n\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}

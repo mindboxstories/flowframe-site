@@ -1,0 +1,172 @@
+{
+  "slug": "photo-check-2026-12-04",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Throwaway photo check, delete after.",
+  "segments": [
+    {
+      "id": "p1",
+      "kind": "item",
+      "n": 1,
+      "name": "Photo 1",
+      "price": "$78.99",
+      "img": "https://images.unsplash.com/photo-1774074645537-f72f70d40d12",
+      "asin": "B0CSZ7WBYW",
+      "was": "$129.99",
+      "sources": [
+        "Amazon listing 4 Dec",
+        "Gizmodo 2 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p2",
+      "kind": "item",
+      "n": 2,
+      "name": "Photo 2",
+      "price": "$78.99",
+      "img": "https://images.unsplash.com/photo-1751262444163-a25a66cd2011",
+      "asin": "B0CSZ7WBYW",
+      "was": "$129.99",
+      "sources": [
+        "Amazon listing 4 Dec",
+        "Gizmodo 2 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p3",
+      "kind": "item",
+      "n": 3,
+      "name": "Photo 3",
+      "price": "$78.99",
+      "img": "https://images.unsplash.com/photo-1745846664210-756817e1b19c",
+      "asin": "B0CSZ7WBYW",
+      "was": "$129.99",
+      "sources": [
+        "Amazon listing 4 Dec",
+        "Gizmodo 2 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p4",
+      "kind": "item",
+      "n": 4,
+      "name": "Photo 4",
+      "price": "$78.99",
+      "img": "https://images.unsplash.com/photo-1627670381055-487000952cb0",
+      "asin": "B0CSZ7WBYW",
+      "was": "$129.99",
+      "sources": [
+        "Amazon listing 4 Dec",
+        "Gizmodo 2 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p5",
+      "kind": "item",
+      "n": 5,
+      "name": "Photo 5",
+      "price": "$78.99",
+      "img": "https://images.unsplash.com/photo-1669385184561-1f4d6153bd65",
+      "asin": "B0CSZ7WBYW",
+      "was": "$129.99",
+      "sources": [
+        "Amazon listing 4 Dec",
+        "Gizmodo 2 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "p6",
+      "kind": "item",
+      "n": 6,
+      "name": "Photo 6",
+      "price": "$78.99",
+      "img": "https://images.unsplash.com/photo-1789568682888-07c4393384b9",
+      "asin": "B0CSZ7WBYW",
+      "was": "$129.99",
+      "sources": [
+        "Amazon listing 4 Dec",
+        "Gizmodo 2 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "check",
+      "kicker": "Real deal · checked today",
+      "title": {
+        "pre": "Soggy leftovers?",
+        "accent": "$78.99 fixes it"
+      },
+      "hook": "Leftover pizza always comes out soggy? Seventy-eight ninety-nine fixes it.",
+      "picks": [
+        {
+          "id": "p1",
+          "text": "Photo check, seventy-eight dollars. The catch? None.",
+          "feel": "Photo 1",
+          "catch": "check"
+        },
+        {
+          "id": "p2",
+          "text": "Photo check, seventy-eight dollars. The catch? None.",
+          "feel": "Photo 2",
+          "catch": "check"
+        },
+        {
+          "id": "p3",
+          "text": "Photo check, seventy-eight dollars. The catch? None.",
+          "feel": "Photo 3",
+          "catch": "check"
+        },
+        {
+          "id": "p4",
+          "text": "Photo check, seventy-eight dollars. The catch? None.",
+          "feel": "Photo 4",
+          "catch": "check"
+        },
+        {
+          "id": "p5",
+          "text": "Photo check, seventy-eight dollars. The catch? None.",
+          "feel": "Photo 5",
+          "catch": "check"
+        },
+        {
+          "id": "p6",
+          "text": "Photo check, seventy-eight dollars. The catch? None.",
+          "feel": "Photo 6",
+          "catch": "check"
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a pizza lover"
+    }
+  ]
+}
