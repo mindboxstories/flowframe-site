@@ -1,0 +1,66 @@
+{
+  "slug": "deals-2026-12-06",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily deal Short 6 Dec 2026, format v3 single (one pick, problem-first hook).",
+  "segments": [
+    {
+      "id": "bedsureheated",
+      "kind": "item",
+      "n": 1,
+      "name": "Bedsure Heated Throw",
+      "price": "$36.97",
+      "img": "https://images.unsplash.com/photo-1748309025784-d16e142b1cb1",
+      "asin": "B0BZR6YBHK",
+      "was": "$68.99",
+      "sources": [
+        "Amazon listing 6 Dec",
+        "NBC Select 6 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal \u00b7 checked today",
+      "title": {
+        "pre": "Cold on the couch?",
+        "accent": "$36.97 fixes it"
+      },
+      "hook": "Freezing on the couch every night? Thirty-seven dollars fixes it.",
+      "picks": [
+        {
+          "id": "bedsureheated",
+          "text": "The Bedsure Heated Throw, thirty-six dollars and ninety-seven cents. The catch? It needs an outlet, so the cord limits where you sit.",
+          "feel": "Warm before you sit down",
+          "catch": "It needs a wall outlet."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a cold-natured friend"
+    }
+  ],
+  "youtube": {
+    "title": "Cold on the couch? Bedsure heated throw is $36.97 #shorts",
+    "tags": [
+      "bedsure heated blanket",
+      "heated throw blanket",
+      "electric blanket deal",
+      "amazon deals",
+      "christmas gift ideas 2026",
+      "gifts under 50",
+      "cozy gifts",
+      "deals today"
+    ],
+    "description": "Bedsure Heated Blanket Throw 50x60 (grey): $36.97 (list $68.99), checked Dec 6, 2026. Sources: Amazon listing (6 Dec, Limited time deal) and NBC Select (6 Dec).\n\nUS: https://www.amazon.com/dp/B0BZR6YBHK?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Bedsure+Heated+Blanket+Throw&tag=digittouch-21\n(Links in Shorts aren't clickable: use the link on our channel page.)\n\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
