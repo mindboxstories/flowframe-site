@@ -1,0 +1,66 @@
+{
+  "slug": "deals-2026-12-10",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily deal Short 10 Dec 2026, format v3 single (one pick, problem-first hook).",
+  "segments": [
+    {
+      "id": "echospot",
+      "kind": "item",
+      "n": 1,
+      "name": "Amazon Echo Spot",
+      "price": "$44.99",
+      "img": "https://images.unsplash.com/photo-1615834593791-aa31b118afe0",
+      "asin": "B0BFC7WQ6R",
+      "was": "$109.99",
+      "sources": [
+        "Amazon listing 10 Dec",
+        "9to5Toys 10 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal · checked today",
+      "title": {
+        "pre": "Phone as an alarm?",
+        "accent": "$44.99 fixes it"
+      },
+      "hook": "Phone still your alarm clock? Forty-four ninety-nine fixes it.",
+      "picks": [
+        {
+          "id": "echospot",
+          "text": "The Amazon Echo Spot, forty-four dollars and ninety-nine cents. The catch? The screen is tiny, so no videos.",
+          "feel": "Phone off the nightstand",
+          "catch": "Tiny screen: no video calls or shows."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a snooze addict"
+    }
+  ],
+  "youtube": {
+    "title": "Phone still your alarm? Amazon Echo Spot is $44.99 #shorts",
+    "tags": [
+      "amazon echo spot",
+      "echo spot deal",
+      "alexa alarm clock",
+      "smart alarm clock",
+      "amazon deals",
+      "christmas gift ideas 2026",
+      "gifts under 50",
+      "deals today"
+    ],
+    "description": "Amazon Echo Spot smart alarm clock (Black): $44.99 (list $109.99), checked Dec 10, 2026. Sources: Amazon listing (10 Dec) and 9to5Toys (10 Dec).\n\nUS: https://www.amazon.com/dp/B0BFC7WQ6R?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Amazon+Echo+Spot&tag=digittouch-21\n(Links in Shorts aren't clickable: use the link on our channel page.)\n\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
