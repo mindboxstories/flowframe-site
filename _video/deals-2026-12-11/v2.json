@@ -1,0 +1,66 @@
+{
+  "slug": "deals-2026-12-11",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily deal Short 11 Dec 2026, format v3 single (one pick, problem-first hook).",
+  "segments": [
+    {
+      "id": "lasko",
+      "kind": "item",
+      "n": 1,
+      "name": "Lasko Ceramic Heater",
+      "price": "$54.49",
+      "img": "https://images.unsplash.com/photo-1547186577-a3f4fa07c2ef",
+      "asin": "B000TTSXNI",
+      "was": "$79.99",
+      "sources": [
+        "Amazon listing 11 Dec",
+        "CNN Underscored 10 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal · checked today",
+      "title": {
+        "pre": "Cold home office?",
+        "accent": "$54.49 fixes it"
+      },
+      "hook": "Freezing at your desk all day? Fifty-four forty-nine fixes it.",
+      "picks": [
+        {
+          "id": "lasko",
+          "text": "The Lasko ceramic tower heater, fifty-four dollars and forty-nine cents. The catch? Plug it into a wall outlet, not a power strip.",
+          "feel": "Toasty room in minutes",
+          "catch": "Wall outlet only, not a power strip."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a cold coworker"
+    }
+  ],
+  "youtube": {
+    "title": "Cold home office? Lasko space heater is $54.49 today #shorts",
+    "tags": [
+      "lasko space heater",
+      "space heater deal",
+      "ceramic tower heater",
+      "home office heater",
+      "amazon deals",
+      "christmas gift ideas 2026",
+      "gifts under 60",
+      "deals today"
+    ],
+    "description": "Lasko 1500W ceramic tower space heater with remote: $54.49 (list $79.99), checked Dec 11, 2026. Sources: Amazon listing (11 Dec) and CNN Underscored Gift of the Day (10 Dec, $54).\n\nUS: https://www.amazon.com/dp/B000TTSXNI?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Lasko+ceramic+tower+heater&tag=digittouch-21\n(Links in Shorts aren't clickable: use the link on our channel page.)\n\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
