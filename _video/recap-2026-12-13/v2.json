@@ -1,0 +1,121 @@
+{
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/",
+  "short_cta": "",
+  "slug": "recap-2026-12-13",
+  "short_label": "this week's finds",
+  "_note": "Weekly recap (R22), 13 Dec 2026. Prices rechecked 13 Dec ~19:08Z.",
+  "segments": [
+    {
+      "id": "bedsureheated",
+      "kind": "item",
+      "n": 1,
+      "name": "Bedsure Heated Throw",
+      "price": "$39.99",
+      "img": "https://images.unsplash.com/photo-1748309025784-d16e142b1cb1",
+      "asin": "B0BZR6YBHK",
+      "was": "$68.99",
+      "sources": [
+        "Amazon listing 13 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "today"
+    },
+    {
+      "id": "pebblekeys",
+      "kind": "item",
+      "n": 2,
+      "name": "Logitech Pebble Keys 2",
+      "price": "$28.49",
+      "img": "https://images.unsplash.com/photo-1585314614250-d213876625e1",
+      "asin": "B0BT4DP7SC",
+      "was": "$39.99",
+      "sources": [
+        "Amazon listing 13 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "echospot",
+      "kind": "item",
+      "n": 3,
+      "name": "Amazon Echo Spot",
+      "price": "$44.99",
+      "img": "https://images.unsplash.com/photo-1615834593791-aa31b118afe0",
+      "asin": "B0BFC7WQ6R",
+      "was": "$109.99",
+      "sources": [
+        "Amazon listing 13 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    },
+    {
+      "id": "lasko",
+      "kind": "item",
+      "n": 4,
+      "name": "Lasko Ceramic Heater",
+      "price": "$54.49",
+      "img": "https://images.unsplash.com/photo-1547186577-a3f4fa07c2ef",
+      "asin": "B000TTSXNI",
+      "was": "$79.99",
+      "sources": [
+        "Amazon listing 13 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Rechecked today, 13 Dec",
+      "title": {
+        "pre": "This week's deals",
+        "accent": "3 still live"
+      },
+      "hook": "This week's deals, rechecked today. Three are still live. One is gone.",
+      "picks": [
+        {
+          "id": "bedsureheated",
+          "text": "First, one that got away. The Bedsure heated throw was thirty-six ninety-seven last Sunday. Today it's thirty-nine ninety-nine. The catch? That lower price has gone.",
+          "feel": "Gone: was $36.97 on 6 Dec",
+          "catch": "Up to $39.99 on 13 Dec.",
+          "cue": "Heads-up"
+        },
+        {
+          "id": "pebblekeys",
+          "text": "Logitech's Pebble Keys Two, still twenty-eight forty-nine. The catch? The keys don't light up.",
+          "feel": "Real keys for your phone",
+          "catch": "No backlight for night typing."
+        },
+        {
+          "id": "echospot",
+          "text": "The Amazon Echo Spot, still forty-four ninety-nine. The catch? The screen is tiny, so no videos.",
+          "feel": "Phone off the nightstand",
+          "catch": "Tiny screen: no video calls or shows."
+        },
+        {
+          "id": "lasko",
+          "text": "And the Lasko tower heater, still fifty-four forty-nine. The catch? Wall outlet only, never a power strip.",
+          "feel": "Toasty room in minutes",
+          "catch": "Wall outlet only, not a power strip."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Prices checked 13 Dec",
+      "share": "Send this to a last-minute shopper"
+    }
+  ]
+}
