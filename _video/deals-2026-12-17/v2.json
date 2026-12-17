@@ -1,0 +1,64 @@
+{
+  "slug": "deals-2026-12-17",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/black-friday-2026",
+  "short_label": "deals today",
+  "short_cta": "",
+  "segments": [
+    {
+      "id": "ember",
+      "kind": "item",
+      "n": 1,
+      "name": "Ember Mug 3, 14 oz",
+      "price": "$99.99",
+      "small": "now",
+      "img": "https://images.unsplash.com/photo-1579554883695-270d53153f96",
+      "asin": "B0HJ95JL6Z",
+      "was": "$149.95",
+      "sources": [
+        "Amazon listing 17 Dec",
+        "CNN Underscored 15 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": ""
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal \u00b7 checked today",
+      "title": {
+        "pre": "Coffee gone cold?",
+        "accent": "$99.99 fixes it"
+      },
+      "hook": "Coffee cold already? Ninety-nine ninety-nine fixes it.",
+      "picks": [
+        {
+          "id": "ember",
+          "text": "The Ember Mug, ninety-nine dollars and ninety-nine cents. The catch? Away from its coaster, it runs on a battery.",
+          "feel": "Warm to the last sip",
+          "catch": "Off its coaster, it runs on battery."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a slow sipper"
+    }
+  ],
+  "youtube": {
+    "title": "Coffee gone cold? Ember Mug 3 is $99.99 today #shorts",
+    "tags": [
+      "ember mug",
+      "heated coffee mug",
+      "amazon deals",
+      "deals today",
+      "christmas gift ideas",
+      "coffee gifts",
+      "ember mug deal"
+    ],
+    "description": "Ember Mug 3 (14 oz), $99.99, was $149.95. Checked 17 Dec 2026 (Amazon listing 17 Dec; CNN Underscored 15 Dec).\n\nUS: https://www.amazon.com/dp/B0HJ95JL6Z?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Ember+Mug+3+14oz&tag=digittouch-21\n\n(Links in Shorts aren't clickable: use the link on our channel page.)\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
