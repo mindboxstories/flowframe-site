@@ -1,0 +1,66 @@
+{
+  "slug": "deals-2026-12-18",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds/black-friday-2026",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily 3-deal Short. Copy to _video/deals-<YYYY-MM-DD>/v2.json, set slug to the folder name, replace the 3 items, the stack and the youtube block. Render: shorts.yml slug=deals-<date> mode=stack ids=deals. | v3 SINGLE (26 Nov 2026): one pick per Short, problem-first title.pre + price accent, no 'sticker' key so the cover shows the price.",
+  "segments": [
+    {
+      "id": "roku",
+      "kind": "item",
+      "n": 1,
+      "name": "Roku Stick Plus 4K",
+      "price": "$33.50",
+      "img": "https://images.unsplash.com/photo-1538131587570-641359811581",
+      "asin": "B0DXY833HV",
+      "was": "$59.99",
+      "sources": [
+        "Amazon listing 18 Dec",
+        "Mashable 16 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal \u00b7 checked today",
+      "title": {
+        "pre": "Old TV too slow?",
+        "accent": "$33.50 fixes it"
+      },
+      "hook": "Your old TV lags on everything. Thirty-three fifty fixes it.",
+      "picks": [
+        {
+          "id": "roku",
+          "text": "The Roku Streaming Stick Plus, thirty-three dollars and fifty cents. The catch? It needs an HDMI port and Wi-Fi.",
+          "feel": "No more waiting on apps",
+          "catch": "Needs an HDMI port and Wi-Fi."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a movie lover"
+    }
+  ],
+  "youtube": {
+    "title": "Old TV too slow? Roku Streaming Stick Plus is $33.50 #shorts",
+    "tags": [
+      "roku streaming stick",
+      "streaming stick deal",
+      "amazon deals",
+      "deals today",
+      "christmas gift ideas",
+      "tv upgrade",
+      "4k streaming",
+      "roku deal"
+    ],
+    "description": "Roku Streaming Stick Plus (4K), $33.50, was $59.99. Checked 18 Dec 2026 (Amazon listing 18 Dec; Mashable 16 Dec).\n\nUS: https://www.amazon.com/dp/B0DXY833HV?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Roku+Streaming+Stick+Plus&tag=digittouch-21\n\n(Links in Shorts aren't clickable: use the link on our channel page.)\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
