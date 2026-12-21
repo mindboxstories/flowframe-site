@@ -3,7 +3,7 @@
   "version": "v2",
   "voice": "af_heart",
   "speed": 1.1,
-  "guide": "flowframe.shop/finds/black-friday-2026",
+  "guide": "flowframe.shop/finds",
   "short_label": "deals today",
   "short_cta": "",
   "_note": "Daily 3-deal Short. Copy to _video/deals-<YYYY-MM-DD>/v2.json, set slug to the folder name, replace the 3 items, the stack and the youtube block. Render: shorts.yml slug=deals-<date> mode=stack ids=deals. | v3 SINGLE (26 Nov 2026): one pick per Short, problem-first title.pre + price accent, no 'sticker' key so the cover shows the price.",
@@ -88,7 +88,7 @@
     "title": "3 deals worth it today: Stanley $22.50, AirPods Pro 3 $169.99 + 1 #shorts",
     "tags": [
       "amazon deals",
-      "black friday deals 2026",
+      "deals under $50",
       "deals today",
       "stanley cup deal",
       "airpods pro 3 deal",
