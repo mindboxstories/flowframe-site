@@ -1,0 +1,66 @@
+{
+  "slug": "deals-2026-12-21",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily single-deal Short (v3). Render: shorts.yml slug=deals-<date> mode=stack ids=deals.",
+  "segments": [
+    {
+      "id": "crockpot",
+      "kind": "item",
+      "n": 1,
+      "name": "Crock-Pot 7-Qt Cooker",
+      "price": "$31.99",
+      "img": "https://images.unsplash.com/photo-1544233726-9f1d2b27be8b",
+      "asin": "B003OAJGJO",
+      "was": "$59.99",
+      "sources": [
+        "Amazon listing 21 Dec",
+        "Slickdeals 19 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Real deal · checked today",
+      "title": {
+        "pre": "Too tired to cook?",
+        "accent": "$31.99 fixes it"
+      },
+      "hook": "Too tired to cook tonight? Thirty-one ninety-nine fixes it.",
+      "picks": [
+        {
+          "id": "crockpot",
+          "text": "The Crock-Pot 7-Quart Slow Cooker, thirty-one dollars and ninety-nine cents. The catch? It's a manual dial, with no timer.",
+          "feel": "Dinner waits for you",
+          "catch": "Manual dial: no programmable timer."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a busy cook"
+    }
+  ],
+  "youtube": {
+    "title": "Too tired to cook? Crock-Pot 7-Qt slow cooker is $31.99 #shorts",
+    "tags": [
+      "crock pot slow cooker",
+      "slow cooker deal",
+      "amazon deals",
+      "deals today",
+      "christmas gift ideas",
+      "easy dinner",
+      "kitchen deals",
+      "deals under $50"
+    ],
+    "description": "Crock-Pot 7-Quart Oval Manual Slow Cooker, $31.99, was $59.99. Checked 21 Dec 2026 (Amazon listing 21 Dec; Slickdeals 19 Dec).\n\nUS: https://www.amazon.com/dp/B003OAJGJO?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=Crock-Pot+7+Quart+Slow+Cooker&tag=digittouch-21\n\n(Links in Shorts aren't clickable: use the link on our channel page.)\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
