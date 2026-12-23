@@ -1,0 +1,66 @@
+{
+  "slug": "deals-2026-12-23",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily single-deal Short (v3). Render: shorts.yml slug=deals-<date> mode=stack ids=deals.",
+  "segments": [
+    {
+      "id": "jblclip",
+      "kind": "item",
+      "n": 1,
+      "name": "JBL Clip 5 Speaker",
+      "price": "$49.95",
+      "img": "https://images.unsplash.com/photo-1760088348190-023af514df23",
+      "asin": "B0CTP56C5R",
+      "was": "$79.95",
+      "sources": [
+        "Amazon listing 23 Dec",
+        "Lifehacker 22 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "now"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Today's deal · checked Dec 23",
+      "title": {
+        "pre": "Phone too quiet?",
+        "accent": "$49.95 fixes it"
+      },
+      "hook": "Phone speaker too quiet outside? Forty-nine ninety-five fixes it.",
+      "picks": [
+        {
+          "id": "jblclip",
+          "text": "The JBL Clip 5, forty-nine dollars and ninety-five cents. The catch? It's compact, so no big-room sound.",
+          "feel": "Music goes where you go",
+          "catch": "Compact: not built for big rooms."
+        }
+      ],
+      "cta": "Follow for one real deal a day.",
+      "cta_kicker": "Deals checked today",
+      "share": "Send this to a music lover"
+    }
+  ],
+  "youtube": {
+    "title": "Phone too quiet outside? JBL Clip 5 is $49.95 today #shorts",
+    "tags": [
+      "jbl clip 5",
+      "bluetooth speaker deal",
+      "amazon deals",
+      "deals today",
+      "christmas gift ideas",
+      "last minute gifts",
+      "portable speaker",
+      "deals under $50"
+    ],
+    "description": "JBL Clip 5 portable Bluetooth speaker, $49.95, was $79.95. Checked 23 Dec 2026 (Amazon listing 23 Dec; Lifehacker 22 Dec).\n\nUS: https://www.amazon.com/dp/B0CTP56C5R?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=JBL+Clip+5&tag=digittouch-21\n\n(Links in Shorts aren't clickable: use the link on our channel page.)\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nNarrated with an AI voice; music made by us."
+  }
+}
