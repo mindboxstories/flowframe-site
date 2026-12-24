@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe3cf"/><stop offset="1" stop-color="#e3d3b8"/></linearGradient>
+<pattern id="bris" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M0 7h14" stroke="#1f5fbf" stroke-width="3"/></pattern>
+<g id="lint"><circle cx="0" cy="0" r="30" fill="#b9b4ac"/><circle cx="26" cy="-10" r="24" fill="#cfcac2"/><circle cx="-24" cy="-8" r="22" fill="#a9a49c"/><circle cx="8" cy="18" r="26" fill="#c3beb6"/></g>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<rect x="896" y="1240" width="184" height="430" fill="#d8c8aa"/>
+<rect y="1660" width="1080" height="260" fill="#cdb995"/>
+<rect y="1654" width="1080" height="10" fill="#b8a27a"/>
+<g transform="translate(120,460) scale(.8)">
+
+<!-- wall block at right -->
+
+<!-- dryer -->
+<rect x="50" y="800" width="460" height="700" rx="36" fill="#f7f4ee" stroke="#1d1b22" stroke-width="8"/>
+<rect x="50" y="800" width="460" height="120" rx="36" fill="#e4dfd4" stroke="#1d1b22" stroke-width="8"/>
+<circle cx="130" cy="860" r="20" fill="#f6b73c" stroke="#1d1b22" stroke-width="6"/>
+<rect x="190" y="846" width="240" height="28" rx="14" fill="#fff" stroke="#1d1b22" stroke-width="6"/>
+<circle cx="280" cy="1180" r="170" fill="#c9d3dc" stroke="#1d1b22" stroke-width="10"/>
+<circle cx="280" cy="1180" r="128" fill="#7b8da0" stroke="#1d1b22" stroke-width="8"/>
+<path d="M200 1130q60-50 150 0" stroke="#fff" stroke-width="10" fill="none" opacity=".45" stroke-linecap="round"/>
+<!-- duct (cutaway) -->
+<rect x="510" y="1000" width="470" height="150" fill="#fbf8f2" stroke="#1d1b22" stroke-width="8"/>
+<rect x="510" y="1000" width="470" height="30" fill="#e6e0d3"/>
+<!-- lint clog -->
+<g transform="translate(640,1078)"><use href="#lint"/></g>
+<g transform="translate(700,1090) scale(1.1)"><use href="#lint"/></g>
+<g transform="translate(560,1100) scale(.8)"><use href="#lint"/></g>
+<g transform="translate(610,1050) scale(.7)"><use href="#lint"/></g>
+<!-- brush: coiled blue flexible rod w/ bristles entering from right -->
+<rect x="760" y="1042" width="230" height="66" rx="10" fill="#2f78e0" stroke="#1d1b22" stroke-width="6"/>
+<rect x="760" y="1042" width="230" height="66" rx="10" fill="url(#bris)" opacity=".55"/>
+<g stroke="#1f5fbf" stroke-width="5" stroke-linecap="round">
+<path d="M780 1042l-14-26M810 1042l-12-30M840 1042l-10-30M870 1042l-8-30M780 1108l-14 26M810 1108l-12 30M840 1108l-10 30M870 1108l-8 30M760 1075l-26 0M760 1060l-24-10M760 1090l-24 10"/>
+</g>
+<!-- hose from brush end, out of the wall side, curving down to vacuum -->
+<path d="M990 1075 C1040 1075 1050 1075 1050 1160 L1050 1330" stroke="#1d1b22" stroke-width="64" fill="none" stroke-linecap="round"/>
+<path d="M990 1075 C1040 1075 1050 1075 1050 1160 L1050 1330" stroke="#6c7687" stroke-width="48" fill="none" stroke-linecap="round" stroke-dasharray="14 8"/>
+<!-- vacuum -->
+<rect x="700" y="1330" width="340" height="170" rx="40" fill="#e24d45" stroke="#1d1b22" stroke-width="8"/>
+<rect x="730" y="1300" width="150" height="50" rx="14" fill="#1d1b22"/>
+<circle cx="770" cy="1500" r="34" fill="#1d1b22"/><circle cx="970" cy="1500" r="34" fill="#1d1b22"/>
+<circle cx="770" cy="1500" r="14" fill="#9aa"/><circle cx="970" cy="1500" r="14" fill="#9aa"/>
+<rect x="760" y="1390" width="200" height="22" rx="11" fill="#fff" opacity=".7"/>
+<!-- lint puffs flowing right -->
+<g transform="translate(900,1000) scale(.45)"><use href="#lint"/></g>
+<g transform="translate(940,960) scale(.35)"><use href="#lint"/></g>
+<g transform="translate(1050,1230) scale(.3)"><use href="#lint"/></g>
+<!-- arrows (suction) -->
+<g fill="#f6b73c" stroke="#1d1b22" stroke-width="5" stroke-linejoin="round">
+<path d="M640 930h110v-26l54 50-54 50v-26h-110z"/>
+</g>
+</g>
+</svg>
