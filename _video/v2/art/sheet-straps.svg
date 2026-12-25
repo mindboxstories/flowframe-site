@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9ddf0"/><stop offset="1" stop-color="#d9c9e6"/></linearGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+
+<!-- ===== PROBLEM panel: sheet corner popped off ===== -->
+<g transform="translate(60,640)">
+  <rect width="960" height="520" rx="44" fill="#fff" opacity=".55" stroke="#1d1b22" stroke-width="8"/>
+  <!-- mattress -->
+  <path d="M110 330 L470 190 L880 300 L880 400 L470 470 L110 430 Z" fill="#cfd6df" stroke="#1d1b22" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M110 330 L470 190 L880 300 L470 340 Z" fill="#e8ecf1" stroke="#1d1b22" stroke-width="8" stroke-linejoin="round"/>
+  <!-- bare mattress corner showing (sheet popped) -->
+  <path d="M110 330 L250 276 L330 350 L200 392 Z" fill="#b9c2cf" stroke="#1d1b22" stroke-width="6" stroke-linejoin="round"/>
+  <!-- sheet, bunched and lifted at the left corner -->
+  <path d="M250 276 C330 190 520 150 700 215 L880 300 L470 340 L330 350 Z" fill="#7cc4e8" stroke="#1d1b22" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M330 350 C300 300 330 230 380 200 C420 240 410 300 470 340 Z" fill="#5fb0da" stroke="#1d1b22" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M400 215c40 40 20 90 60 125M470 190c50 30 40 80 90 130" stroke="#3d86ad" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- curled sheet edge hanging off the corner -->
+  <path d="M250 276 C210 300 170 330 150 380 C190 380 230 370 260 360" fill="#7cc4e8" stroke="#1d1b22" stroke-width="7" stroke-linejoin="round"/>
+  <!-- red X -->
+  <circle cx="830" cy="100" r="62" fill="#e5484d" stroke="#1d1b22" stroke-width="8"/>
+  <path d="M800 70l60 60M860 70l-60 60" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+</g>
+
+<!-- arrow down -->
+<path d="M540 1180 v70" stroke="#1d1b22" stroke-width="14" stroke-linecap="round"/>
+<path d="M500 1230 l40 46 l40 -46" stroke="#1d1b22" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+<!-- ===== FIX panel: strap holds the corner ===== -->
+<g transform="translate(60,1300)">
+  <rect width="960" height="520" rx="44" fill="#fff" opacity=".55" stroke="#1d1b22" stroke-width="8"/>
+  <!-- mattress -->
+  <path d="M110 330 L470 190 L880 300 L880 400 L470 470 L110 430 Z" fill="#cfd6df" stroke="#1d1b22" stroke-width="8" stroke-linejoin="round"/>
+  <!-- sheet tight over the top -->
+  <path d="M110 330 L470 190 L880 300 L470 340 Z" fill="#7cc4e8" stroke="#1d1b22" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M110 330 L470 340 L470 470 L110 430 Z" fill="#7cc4e8" stroke="#1d1b22" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M470 340 L880 300 L880 400 L470 470 Z" fill="#6bb6dc" stroke="#1d1b22" stroke-width="8" stroke-linejoin="round"/>
+  <!-- strap: black elastic band across the underside of the corner, two clips on the sheet edge -->
+  <path d="M190 392 L470 420" stroke="#1d1b22" stroke-width="18" stroke-linecap="round"/>
+  <path d="M470 420 L800 372" stroke="#1d1b22" stroke-width="18" stroke-linecap="round"/>
+  <!-- clips -->
+  <g transform="translate(190,392)"><rect x="-26" y="-30" width="52" height="60" rx="10" fill="#f6b73c" stroke="#1d1b22" stroke-width="7"/><path d="M-12 -30v-22h24v22" fill="#e09a14" stroke="#1d1b22" stroke-width="6" stroke-linejoin="round"/></g>
+  <g transform="translate(800,372)"><rect x="-26" y="-30" width="52" height="60" rx="10" fill="#f6b73c" stroke="#1d1b22" stroke-width="7"/><path d="M-12 -30v-22h24v22" fill="#e09a14" stroke="#1d1b22" stroke-width="6" stroke-linejoin="round"/></g>
+  <!-- slider -->
+  <rect x="440" y="396" width="60" height="46" rx="10" fill="#fff" stroke="#1d1b22" stroke-width="6"/>
+  <!-- green check -->
+  <circle cx="830" cy="100" r="62" fill="#2fb36b" stroke="#1d1b22" stroke-width="8"/>
+  <path d="M798 100l24 26l44-52" stroke="#fff" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,64 @@
+{
+  "slug": "deals-2026-12-25",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily single-find Short (v3). Render: shorts.yml slug=deals-<date> mode=stack ids=deals.",
+  "segments": [
+    {
+      "id": "sheetstraps",
+      "kind": "item",
+      "n": 1,
+      "name": "Bed Sheet Holder Straps",
+      "price": "$7.33",
+      "img": "local:art/sheet-straps.png",
+      "asin": "B07JKT7L9S",
+      "sources": [
+        "Amazon listing 25 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "only"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Today's find · checked Dec 25",
+      "title": {
+        "pre": "Sheets slip off?",
+        "accent": "Straps, $7.33"
+      },
+      "hook": "Sheet keeps popping off the corner? There's a strap, seven thirty-three.",
+      "picks": [
+        {
+          "id": "sheetstraps",
+          "text": "The bed sheet strap set, seven dollars and thirty-three cents. The catch? This set has just two straps.",
+          "feel": "Sheets stay put",
+          "catch": "This set has just two straps."
+        }
+      ],
+      "cta": "Follow for one useful find a day.",
+      "cta_kicker": "Finds checked today",
+      "share": "Send this to a restless sleeper"
+    }
+  ],
+  "youtube": {
+    "title": "Sheet keeps slipping off? There's a strap, $7.33 #shorts",
+    "tags": [
+      "bed sheet holder straps",
+      "sheet straps",
+      "amazon finds",
+      "useful amazon finds",
+      "bedroom hacks",
+      "home gadgets",
+      "fitted sheet fix",
+      "under $10"
+    ],
+    "description": "Bed sheet holder straps (2-piece set), $7.33. Checked 25 Dec 2026 on the Amazon listing (4.5 stars, 27,000+ ratings).\n\nUS: https://www.amazon.com/dp/B07JKT7L9S?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=bed+sheet+holder+straps&tag=digittouch-21\n\n(Links in Shorts aren't clickable: use the link on our channel page.)\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nIllustration drawn by us. Narrated with an AI voice; music made by us."
+  }
+}
