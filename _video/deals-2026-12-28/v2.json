@@ -1,0 +1,64 @@
+{
+  "slug": "deals-2026-12-28",
+  "version": "v2",
+  "voice": "af_heart",
+  "speed": 1.1,
+  "guide": "flowframe.shop/finds",
+  "short_label": "deals today",
+  "short_cta": "",
+  "_note": "Daily single-find Short (v3). Render: shorts.yml slug=deals-<date> mode=stack ids=deals.",
+  "segments": [
+    {
+      "id": "doorsweep",
+      "kind": "item",
+      "n": 1,
+      "name": "Door draft stopper",
+      "price": "$9.99",
+      "img": "local:art/door-sweep.png",
+      "asin": "B0D2KRQF1L",
+      "sources": [
+        "Amazon listing 28 Dec"
+      ],
+      "tags": [],
+      "catch": "",
+      "text": "",
+      "small": "only"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "deals",
+      "kicker": "Today's find \u00b7 checked Dec 28",
+      "title": {
+        "pre": "Draft under door?",
+        "accent": "Stopper, $9.99"
+      },
+      "hook": "Cold air sneaking under your door? There's a stopper, nine ninety-nine.",
+      "picks": [
+        {
+          "id": "doorsweep",
+          "text": "The door draft stopper, nine dollars and ninety-nine cents. The catch? Measure your door gap first.",
+          "feel": "Door sealed up tight",
+          "catch": "Measure your door gap first."
+        }
+      ],
+      "cta": "Follow for one useful find a day.",
+      "cta_kicker": "Finds checked today",
+      "share": "Send this to a drafty-house friend"
+    }
+  ],
+  "youtube": {
+    "title": "Cold air under your door? There's a stopper, $9.99 #shorts",
+    "tags": [
+      "door draft stopper",
+      "door sweep",
+      "amazon finds",
+      "useful amazon finds",
+      "home gadgets",
+      "winter home hacks",
+      "door seal",
+      "under $10"
+    ],
+    "description": "Adjustable door draft stopper (door sweep), $9.99. Checked 28 Dec 2026 on the Amazon listing (4.4 stars, 3,000+ ratings).\n\nUS: https://www.amazon.com/dp/B0D2KRQF1L?tag=digittouch-20\nUK: https://www.amazon.co.uk/s?k=door+draft+stopper&tag=digittouch-21\n\n(Links in Shorts aren't clickable: use the link on our channel page.)\nAs an Amazon Associate we earn from qualifying purchases.\nWe haven't tested this ourselves.\nPrices change often; check the current price before you buy.\nIllustration drawn by us. Narrated with an AI voice; music made by us."
+  }
+}
